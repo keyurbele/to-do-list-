@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pro To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container" role="main" aria-label="Professional To-Do List App">
+    <header>
+      <h1>Pro To-Do List</h1>
+      <p>Organize tasks efficiently with priority labels</p>
+    </header>
+
+    <form id="todo-form" aria-label="Add new task form" novalidate>
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="Enter your task"
+        aria-required="true"
+        autocomplete="off"
+      />
+      <select id="priority-select" aria-label="Select task priority">
+        <option value="normal" selected>Normal Priority</option>
+        <option value="high">High Priority</option>
+        <option value="low">Low Priority</option>
+      </select>
+      <button type="submit" aria-label="Add task">Add Task</button>
+    </form>
+
+    <section aria-live="polite" aria-atomic="true" id="alert" class="visually-hidden"></section>
+
+    <ul id="todo-list" aria-label="List of tasks"></ul>
+
+    <button id="clear-completed" aria-label="Clear completed tasks">Clear Completed Tasks</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
